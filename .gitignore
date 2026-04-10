@@ -1,0 +1,79 @@
+**/*.DS_Store
+
+/**/__pycache__
+.env/
+
+node_modules/
+
+/**/venv*
+/**/.venv*
+=======
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+*.secret
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+*.log
+
+# Ignore local generated/service files
+service-accounts/
+storage/
+rclone_config/
+
+# Dagster temporary home directories
+.tmp_dagster_home_*/
+
+# Snyk Security Extension - AI Rules (auto-generated)
+.cursor/rules/snyk_rules.mdc
+integration_tests/data-ingestion-jobs-sa.json
+local/*
+
+# Cloud Run Job deploy configs (contain credentials)
+cloud_run_jobs/**/config.yaml

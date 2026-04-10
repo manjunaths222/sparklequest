@@ -6,7 +6,8 @@ import { THEME_LIST, getTheme } from '../utils/themes';
 
 export default function ChildProfile() {
   const { childId } = useParams();
-  const isNew = childId === 'new';
+  console.log("childId", childId);
+  const isNew = !childId || childId === 'new';
   const navigate = useNavigate();
   const { children, addChild, updateChild, deleteChild } = useData();
 
@@ -36,13 +37,17 @@ export default function ChildProfile() {
     setSaving(true);
     try {
       const data = { name: name.trim(), age: age ? Number(age) : null, theme, gender };
+      console.log("IsNew", isNew);
       if (isNew) {
+        console.log("adding child");
         await addChild(data);
       } else {
+        console.log("updating child");
         await updateChild(childId, data);
       }
       navigate('/dashboard');
     } catch (e) {
+      console.error(e);
       setError('Could not save. Please try again.');
     } finally {
       setSaving(false);
