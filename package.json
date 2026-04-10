@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "verify": "node verify-setup.js"
   },
   "dependencies": {
     "firebase": "^10.12.0",
