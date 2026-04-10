@@ -37,6 +37,29 @@ A beautiful, gamified habit tracker for children with Google Authentication and 
 - **Calendar**: React Calendar
 - **Deployment**: Vercel
 
+## 📚 Documentation Index
+
+**Start here based on your goal:**
+
+| Goal | Document | Time |
+|------|----------|------|
+| **Overview** | [`GETTING_STARTED.md`](./GETTING_STARTED.md) | 5 min |
+| **Quick Setup** | [`QUICK_START.md`](./QUICK_START.md) | 10 min |
+| **Quick Commands** | [`QUICK_REFERENCE.md`](./QUICK_REFERENCE.md) | 2 min |
+| **Firebase Details** | [`PRODUCTION_SETUP.md`](./PRODUCTION_SETUP.md) | 30 min |
+| **Deploy to Vercel** | [`DEPLOY_TO_VERCEL.md`](./DEPLOY_TO_VERCEL.md) | 20 min |
+| **Pre-Launch** | [`DEPLOYMENT_CHECKLIST.md`](./DEPLOYMENT_CHECKLIST.md) | 15 min |
+| **What Changed** | [`IMPLEMENTATION_SUMMARY.md`](./IMPLEMENTATION_SUMMARY.md) | 10 min |
+| **Build Complete** | [`BUILD_COMPLETE.md`](./BUILD_COMPLETE.md) | 5 min |
+
+**⚡ TL;DR?** Run these commands:
+```bash
+cp .env.example .env              # Setup env vars
+npm run verify                    # Verify everything
+npm run dev                       # Test locally
+npm run build                     # Build for production
+```
+
 ## Quick Start
 
 ### 1. Clone & Install
